@@ -57,6 +57,10 @@ Pasta com regra do compilador: pacotes dentro dela só podem ser importados por 
 - Erro interno vai para o log; o cliente recebe mensagem genérica.
 - Erro de entrada responde 4xx; erro do servidor responde 5xx.
 
+## Material de estudo
+
+- [Arquitetura hexagonal em Go](https://claude.ai/artifact/Hgs2RV2d6yAzJJoEMZoFAa): guia com diagrama, código por camada, testes, pegadinhas e quiz.
+
 ## Como rodar
 
 1. Crie um `.env` na raiz com `DATABASE_URL` apontando para o Postgres.
